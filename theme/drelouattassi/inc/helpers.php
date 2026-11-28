@@ -162,7 +162,7 @@ function dro_open_status() {
 			if ( 0 === $i && $hm >= $r[0] ) {
 				continue;
 			}
-			$when = 0 === $i ? t( 'today' ) : ( 1 === $i ? t( 'tomorrow' ) : t( 'day_' . $d ) );
+			$when = 0 === $i ? t( 'today' ) : ( 1 === $i ? t( 'tomorrow' ) : mb_strtolower( t( 'day_' . $d ) ) );
 			return array( 'open' => false, 'text' => sprintf( esc_html( t( 'opens_at' ) ), esc_html( $when ), dro_ltr( $r[0] ) ) );
 		}
 	}
