@@ -59,7 +59,7 @@ add_action( 'customize_register', function ( WP_Customize_Manager $wp ) {
 
 	$images = array(
 		'dro_img_facade'   => 'Façade (bandeau sous le hero)',
-		'dro_img_portrait' => 'Portrait de la Dr',
+		'dro_img_enseigne' => 'Signalétique du centre (section La Docteure — pas de portrait)',
 		'dro_img_accueil'  => 'Accueil',
 		'dro_img_attente'  => 'Salle d\'attente',
 		'dro_img_equip'    => 'Équipement (section consultation)',

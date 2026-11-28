@@ -96,8 +96,9 @@ $dro_chart  = array(
 <section id="cabinet" class="cabinet wrap" aria-labelledby="doc-title">
 	<div id="docteure" class="cabinet__portrait">
 		<?php
-		$dro_portrait = dro_img( 'dro_img_portrait', 'dro-portrait', 'portrait_alt' );
-		echo $dro_portrait ? $dro_portrait : dro_logo_svg( 120 ); // phpcs:ignore
+		// Pas de portrait (choix de la Dr) : la signalétique du centre, à son nom.
+		$dro_sign = dro_img( 'dro_img_enseigne', 'dro-portrait', 'enseigne_alt' );
+		echo $dro_sign ? $dro_sign : dro_logo_svg( 120 ); // phpcs:ignore
 		?>
 	</div>
 	<div class="cabinet__txt">

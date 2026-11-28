@@ -46,9 +46,9 @@ add_action( 'wp_head', function () {
 		'sameAs'                    => array_values( array_filter( array( dro_opt( 'dro_facebook' ) ) ) ),
 		'availableLanguage'         => array( 'fr', 'ar' ),
 	);
-	$portrait = (int) get_theme_mod( 'dro_img_portrait' );
-	if ( $portrait ) {
-		$data['image'] = wp_get_attachment_image_url( $portrait, 'large' );
+	$facade = (int) get_theme_mod( 'dro_img_facade' );
+	if ( $facade ) {
+		$data['image'] = wp_get_attachment_image_url( $facade, 'large' );
 	}
 	echo '<script type="application/ld+json">' . wp_json_encode( $data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . "</script>\n";
 } );

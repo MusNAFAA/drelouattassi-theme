@@ -68,7 +68,7 @@ function dro_strings() {
 		'step4_d'         => array( 'Lunettes ou lentilles, médicaments, examens complémentaires ou chirurgie si besoin.', 'نظارات أو عدسات، أدوية، فحوص تكميلية أو جراحة عند الحاجة.' ),
 		// Docteure / cabinet.
 		'doctor_bio'      => array( "Diplômée des facultés de médecine de Rabat et de Paris, elle a longtemps exercé au service d'ophtalmologie de l'hôpital militaire Mohammed V de Rabat, en médecine et en chirurgie de l'œil. Elle reçoit aujourd'hui adultes et enfants au Centre d'Ophtalmologie El Menzeh, au rez-de-chaussée du Centre Médical El Menzeh, où consulte aussi le Dr A. El Akkaoui.", 'خريجة كليتي الطب بالرباط وباريس، اشتغلت طويلًا بمصلحة طب العيون بالمستشفى العسكري محمد الخامس بالرباط، في طب وجراحة العين. تستقبل اليوم الكبار والأطفال بمركز طب وجراحة العيون المنزه، في الطابق الأرضي للمركز الطبي المنزه، حيث يعمل أيضًا الدكتور أ. العكاوي.' ),
-		'portrait_alt'    => array( 'Portrait de la Dr Narjis El Ouattassi', 'صورة الدكتورة نرجس الوطاسي' ),
+		'enseigne_alt'    => array( "Logo du Centre d'Ophtalmologie El Menzeh au nom de la Dr Narjis El Ouattassi", 'شعار مركز طب وجراحة العيون المنزه باسم الدكتورة نرجس الوطاسي' ),
 		'facade_alt'      => array( "Façade turquoise du Centre d'Ophtalmologie El Menzeh, avenue des FAR", 'واجهة مركز طب وجراحة العيون المنزه، شارع القوات المسلحة الملكية' ),
 		'accueil_alt'     => array( "Accueil du centre", 'استقبال المركز' ),
 		'attente_alt'     => array( "Salle d'attente", 'قاعة الانتظار' ),
