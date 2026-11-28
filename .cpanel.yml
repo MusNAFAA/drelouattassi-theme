@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    - export THEME=/home/drelouattassi/public_html/wp-content/themes/drelouattassi
+    - export UPLOADS=/home/drelouattassi/public_html/wp-content/uploads
+    - /bin/mkdir -p $THEME $UPLOADS
+    - /bin/cp -R theme/drelouattassi/. $THEME/
+    - /bin/cp server/uploads.htaccess $UPLOADS/.htaccess
