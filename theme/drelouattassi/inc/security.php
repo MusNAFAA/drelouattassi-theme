@@ -34,12 +34,27 @@ add_action( 'wp_before_admin_bar_render', function () {
 	$wp_admin_bar->remove_menu( 'comments' );
 } );
 
-// Énumération des auteurs redirigée vers l'accueil.
+// Énumération des auteurs : redirection vers l'accueil AVANT la redirection canonique
+// de WordPress (sinon /?author=1 révèle l'identifiant dans l'en-tête Location).
+add_filter( 'redirect_canonical', function ( $redirect, $requested ) {
+	if ( isset( $_GET['author'] ) || false !== strpos( (string) $redirect, '/author/' ) ) {
+		return false;
+	}
+	return $redirect;
+}, 1, 2 );
 add_action( 'template_redirect', function () {
-	if ( is_author() || ( isset( $_GET['author'] ) && ! is_admin() ) ) {
+	if ( ! is_admin() && ( isset( $_GET['author'] ) || is_author() ) ) {
 		wp_safe_redirect( home_url( '/' ), 301 );
 		exit;
 	}
+}, 0 );
+// Pas de lien auteur dans le flux oEmbed ni ailleurs.
+add_filter( 'author_link', function () {
+	return home_url( '/' );
+} );
+add_filter( 'oembed_response_data', function ( $data ) {
+	unset( $data['author_name'], $data['author_url'] );
+	return $data;
 } );
 
 // API des comptes masquée aux visiteurs.
