@@ -73,7 +73,7 @@ $dro_chart  = array(
 			foreach ( $dro_rot as $k => $deg ) {
 				$size = $k < 4 ? 'l' : ( $k < 8 ? 'm' : 's' );
 				$hot  = in_array( $k, array( 1, 6 ), true ) ? ' is-hot' : '';
-				printf( '<span class="tumbling__e tumbling__e--%s%s" style="--r:%ddeg">E</span>', esc_attr( $size ), esc_attr( $hot ), (int) $deg );
+				printf( '<span class="tumbling__e tumbling__e--%s%s" style="--r:%ddeg"></span>', esc_attr( $size ), esc_attr( $hot ), (int) $deg );
 			}
 			?>
 		</div>

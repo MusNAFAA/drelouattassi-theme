@@ -133,6 +133,7 @@ body.lang-ar .chart__line--2{font-size:clamp(38px,7vw,92px)}
 .link-strong{align-self:flex-start;color:var(--ink);font-weight:500}
 .tumbling{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;justify-items:center;align-items:center;font-weight:700;color:var(--ink);direction:ltr}
 .tumbling__e{display:inline-block;transform:rotate(var(--r));line-height:1}
+.tumbling__e::before{content:"E"} /* décor : hors du texte de la page */
 .tumbling__e--l{font-size:clamp(56px,7vw,96px)}
 .tumbling__e--m{font-size:clamp(36px,4.4vw,60px)}
 .tumbling__e--s{font-size:clamp(22px,2.6vw,36px)}
