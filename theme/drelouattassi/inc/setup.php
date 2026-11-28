@@ -86,8 +86,13 @@ add_filter( 'body_class', function ( $c ) {
 /** Titre : « Dr Narjis El Ouattassi — Ophtalmologue, Rabat » sur l'accueil. */
 add_filter( 'document_title_parts', function ( $parts ) {
 	if ( is_front_page() ) {
-		$parts = array( 'title' => t( 'doctor' ), 'tagline' => t( 'tagline' ) );
+		return array( 'title' => t( 'doctor' ), 'tagline' => t( 'tagline' ) );
 	}
+	if ( is_post_type_archive( 'dro_soin' ) ) {
+		$parts['title'] = t( 'soins_title' );
+	}
+	$parts['site'] = t( 'doctor' );
+	unset( $parts['tagline'] );
 	return $parts;
 } );
 add_filter( 'document_title_separator', function () {
